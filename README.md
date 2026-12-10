@@ -18,7 +18,7 @@
 
 I'm **Thomas Giselsson**, founder of **VisionTec ApS**, a small Danish company specialising in industrial computer vision and AI.
 
-I help machine builders and manufacturers make cameras, 3D sensors and AI models solve concrete production tasks: **inspection, measurement, traceability and robot guidance**. From the first feasibility test on real parts to a solution that runs reliably on the line.
+I help machine builders and manufacturers select and use cameras, lenses, lights and 3D sensors for their automation needs. I help developing solutions, software and use AI models to solve concrete production tasks: **inspection, measurement, traceability and robot guidance**. From the first feasibility test on real parts to a solution that runs reliably on the line.
 
 ### What I work on
 
